@@ -1,15 +1,53 @@
-export type Service = { slug: string; title: string; summary: string; value: string; deliverables: string[] };
+export type Service = {
+  slug: string;
+  title: string;
+  summary: string;
+  value: string;
+  timeline: string;
+  deliverables: string[];
+};
+
 export const services: Service[] = [
-  { slug: 'web', title: 'Web Design & Development', summary: 'Websites designed and built as one piece of work.',
-    value: 'A site is often the first impression and the last check before someone gets in touch. I design the experience and build it in code, so what you approve is what ships: fast, responsive and easy to maintain.',
-    deliverables: ['Website design', 'Responsive website development', 'Business and portfolio websites', 'Landing pages', 'UI/UX design'] },
-  { slug: 'brand', title: 'Brand Identity & Graphic Design', summary: 'Identities that look the same everywhere they appear.',
-    value: 'Consistent visual communication makes a business recognisable and easier to trust. You receive a system, not just a logo, so every new piece of material has rules to follow.',
-    deliverables: ['Logo design', 'Visual identity systems', 'Brand collateral', 'Marketing graphics', 'Social media design'] },
-  { slug: 'creative', title: 'Digital Creative', summary: 'Visuals and direction for launches, campaigns and decks.',
-    value: 'When an idea needs to be understood quickly, the visual treatment does the work. I shape the concept and produce the assets that carry it.',
-    deliverables: ['Digital campaign visuals', 'Creative direction', 'Presentation design', 'Digital content design'] },
-  { slug: 'ai', title: 'AI & Workflow Solutions', summary: 'Practical automation for repetitive work.',
-    value: 'Some tasks are better handled by a well-built workflow. I map what you do repeatedly, then build tools that save time, keeping a person in the loop where judgement matters.',
-    deliverables: ['AI-assisted workflows', 'Workflow automation', 'Digital productivity systems', 'Custom AI workflow solutions'] },
+  {
+    slug: 'web',
+    title: 'Web Design & Full-Stack Engineering',
+    summary: 'Flagship websites engineered for speed, clarity, and conversion.',
+    timeline: '2 – 4 Weeks',
+    value:
+      'Your website is your highest-leverage digital asset. I design the interface and engineer the production code in one seamless workflow—ensuring crisp responsiveness, sub-second load times, and an unmistakable visual signature.',
+    deliverables: [
+      'Custom Next.js / React or Modern Web Architecture',
+      'Bespoke Landing Pages & Personal Brand Flagships',
+      'Hospitality, Creative & Studio Portfolios',
+      'Technical SEO, Core Web Vitals & Edge Deployment',
+    ],
+  },
+  {
+    slug: 'ux',
+    title: 'UI/UX Design & Digital Product Systems',
+    summary: 'Editorial interfaces and scalable component libraries.',
+    timeline: '1 – 3 Weeks',
+    value:
+      'Great interfaces feel effortless because every spacing token, typographic scale, and user flow was deliberately solved beforehand. I craft high-contrast design systems that elevate user trust from the first scroll.',
+    deliverables: [
+      'Interactive Figma Prototypes & Wireframes',
+      'Typography, Color & Component Design Systems',
+      'Mobile-First UX Audits & Redesigns',
+      'Micro-Interaction & Motion Choreography',
+    ],
+  },
+  {
+    slug: 'creator',
+    title: 'Creator Direction & Brand Partnerships (@badlikearies)',
+    summary: 'Cultural storytelling, visual campaigns, and audience reach.',
+    timeline: 'Campaign-Based',
+    value:
+      'Leveraging my personal platform @badlikearies, I partner with forward-thinking tech products, lifestyle labels, and creative brands to craft authentic stories that resonate with digitally savvy audiences.',
+    deliverables: [
+      'Sponsored Product Launches & Tech Reviews',
+      'Creative & Visual Direction for Digital Campaigns',
+      'Short-Form Video Storytelling (IG / TikTok / X)',
+      'Brand Ambassadorships & Community Activation',
+    ],
+  },
 ];
