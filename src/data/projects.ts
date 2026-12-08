@@ -10,7 +10,7 @@ export type Project = {
   summary: string;
   role: string[];
   tools: string[];
-  visual: { variant: 'ember' | 'lena' | 'photo'; image?: string; alt: string };
+  visual: { variant: 'ember' | 'lena' | 'photo'; image: string; alt: string };
   highlights: string[];
   sections: { title: string; body: string }[];
   outcomes: string;
@@ -27,30 +27,31 @@ export const projects: Project[] = [
     year: '2025',
     featured: true,
     summary:
-      'A rich, atmospheric digital flagship designed and engineered for Ember & Oak—combining warm editorial typography, tactile visual storytelling, and frictionless reservation flows.',
+      'A rich, atmospheric digital flagship designed and engineered for Ember & Oak—combining editorial typography, tactile visual storytelling, and frictionless reservation flows.',
     role: ['UI/UX Direction', 'Front-End Engineering', 'Responsive Architecture'],
     tools: ['HTML5 / Modern CSS', 'JavaScript', 'Netlify CI/CD'],
     visual: {
       variant: 'ember',
-      alt: 'Ember & Oak warm architectural grid and editorial layout composition',
+      image: '/projects/ember-and-oak.jpg',
+      alt: 'Ember & Oak hospitality web interface showcase',
     },
     highlights: [
-      'Warm nocturnal color palette calibrated for hospitality ambiance',
-      'Fluid mobile-first menu & showcase layout with zero layout shift',
+      'Atmospheric palette calibrated for upscale hospitality and culinary storytelling',
+      'Fluid mobile-first showcase layout with zero layout shift',
       'Deployed on Netlify edge CDN for sub-second global load times',
     ],
     sections: [
       {
         title: 'Overview',
-        body: 'Ember & Oak required a digital presence capable of translating physical warmth, craft, and curated dining/living aesthetics onto mobile and desktop screens without clutter.',
+        body: 'Ember & Oak required a digital presence capable of translating physical warmth, craft, and curated dining aesthetics onto mobile and desktop screens without clutter.',
       },
       {
         title: 'Design & Engineering Approach',
-        body: 'I structured the experience around generous negative space, high-contrast serif/sans pairings, and clear visual hierarchy so visitors move effortlessly from brand story to action.',
+        body: 'I structured the experience around generous negative space, crisp serif/sans pairings, and clear visual hierarchy so visitors move effortlessly from brand story to action.',
       },
       {
         title: 'Execution & Performance',
-        body: 'Built with clean semantic markup, custom CSS layout systems, and optimized asset delivery hosted live at ember-oak-xiqs.netlify.app.',
+        body: 'Built with clean semantic markup, responsive grid systems, and optimized asset delivery hosted live at ember-oak-xiqs.netlify.app.',
       },
     ],
     outcomes:
@@ -71,7 +72,8 @@ export const projects: Project[] = [
     tools: ['Modern CSS', 'JavaScript', 'Responsive Grid', 'Netlify'],
     visual: {
       variant: 'lena',
-      alt: 'Lena Okoro editorial personal brand visual system',
+      image: '/projects/lena-okoro.jpg',
+      alt: 'Lena Okoro executive personal brand web interface',
     },
     highlights: [
       'Editorial asymmetric grid tailored for personal authority and storytelling',
@@ -85,7 +87,7 @@ export const projects: Project[] = [
       },
       {
         title: 'Visual System',
-        body: 'By pairing disciplined Swiss grid alignment with expressive headlines and restrained accent tones, the interface lets photography and copy carry the narrative.',
+        body: 'By pairing disciplined grid alignment with expressive headlines and restrained accent tones, the interface lets photography and copy carry the narrative.',
       },
       {
         title: 'Live Deployment',
@@ -109,11 +111,12 @@ export const projects: Project[] = [
     tools: ['Next.js', 'TypeScript', 'CSS Grid', 'Optimized Image Pipeline'],
     visual: {
       variant: 'photo',
-      alt: 'Upcoming photographer portfolio aperture and gallery grid preview',
+      image: '/projects/studio-lumiere.jpg',
+      alt: 'Studio Lumière upcoming photographer portfolio interface preview',
     },
     highlights: [
       'Zero-compression lightbox & aspect-ratio-aware masonry galleries',
-      'Commission booking flow & private client proofing concept',
+      'Commission booking flow & private client proofing experience',
       'Launching soon — preview architecture available upon request',
     ],
     sections: [
@@ -123,7 +126,7 @@ export const projects: Project[] = [
       },
       {
         title: 'Architectural Vision',
-        body: 'Photographers need interfaces that disappear behind their frames. I am engineering an adaptive dark-room gallery system with smooth transitions, EXIF-inspired metadata tags, and instant mobile swiping.',
+        body: 'Photographers need interfaces that disappear behind their frames. I am engineering an adaptive gallery system with smooth slide transitions, lens/EXIF metadata tags, and instant mobile swiping.',
       },
       {
         title: 'Technical Priorities',
